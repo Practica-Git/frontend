@@ -1,0 +1,15 @@
+{
+  "name": "frontend-express",
+  "version": "0.1.0",
+  "description": "Proyecto frontend básico con Express (servidor estático) - plantilla mínima",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "Jose",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
