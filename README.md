@@ -27,3 +27,15 @@ Proyecto mínimo con **Node.js + Express** para servir un frontend estático.
 ## Notas
 - Proyecto pensado para integrarlo luego con el backend de Paola.
 - Puedes usar `git init` y subirlo a `practica-git/frontend` (o reemplazar el contenido actual).
+
+
+## Información del miembro del equipo
+
+Nombre: José
+Usuario de GitHub: joseiverp
+Rol: Desarrollador
+Ramas en las que he trabajado:
+
+- develop
+
+- feature-jose
